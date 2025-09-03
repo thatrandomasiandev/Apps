@@ -1,0 +1,10 @@
+<div style="text-align: center; margin: 2em 0;">
+  <h2>Support Us</h2>
+  <p>If you'd like to support us, you can scan the PayPal QR code below to donate:</p>
+  <img 
+    src="https://www.paypal.com/qr-standalone?qr=YOUR_PAYPAL_QR_CODE" 
+    alt="PayPal QR Code" 
+    style="width:200px; height:200px; border:1px solid #ccc; border-radius:8px;"
+  />
+  <p>Thank you for your support!</p>
+</div>
